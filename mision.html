@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Misión - I.E. Antonia Moreno de Cáceres</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Estilos específicos para la página de Misión */
+    :root {
+      --primary-color: #006400;
+      --secondary-color: #2e8b57;
+      --accent-color: #4CAF50;
+      --light-color: #eef6f1;
+      --dark-color: #333;
+      --white-color: #fff;
+      --shadow-sm: 0 4px 6px rgba(0,0,0,0.1);
+      --shadow-md: 0 6px 15px rgba(0,0,0,0.15);
+      --shadow-lg: 0 10px 30px rgba(0,0,0,0.2);
+      --border-radius-sm: 8px;
+      --border-radius-md: 15px;
+      --border-radius-lg: 30px;
+      --transition: all 0.3s ease;
+    }
+    
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #f9f9f9 0%, #f0f0f0 100%);
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      position: relative;
+    }
+    
+    .page-banner {
+      background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+      color: var(--white-color);
+      text-align: center;
+      padding: 60px 20px;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .page-banner::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: url('imagenes/logo del colegio.png');
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: 600px;
+      opacity: 0.05;
+      z-index: 1;
+    }
+    
+    .page-banner h1 {
+      font-size: 2.8rem;
+      margin-bottom: 20px;
+      position: relative;
+      z-index: 2;
+      font-weight: 700;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+    }
+    
+    .header-decoration {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 20px;
+      position: relative;
+      z-index: 2;
+    }
+    
+    .decoration-line {
+      width: 80px;
+      height: 3px;
+      background-color: rgba(255,255,255,0.7);
+    }
+    
+    .decoration-circle {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background-color: var(--white-color);
+      margin: 0 10px;
+    }
+    
+    .mision-container {
+      max-width: 900px;
+      margin: -40px auto 50px;
+      padding: 40px;
+      background: var(--white-color);
+      box-shadow: var(--shadow-lg);
+      border-radius: var(--border-radius-md);
+      position: relative;
+      z-index: 10;
+    }
+    
+    .mision-icon {
+      width: 90px;
+      height: 90px;
+      background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+      border-radius: 50%;
+      margin: -85px auto 30px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: var(--white-color);
+      font-size: 2.5rem;
+      box-shadow: var(--shadow-md);
+    }
+    
+    .mision-content {
+      font-size: 1.2rem;
+      line-height: 1.8;
+      margin-bottom: 40px;
+      color: #444;
+      text-align: center;
+    }
+    
+    .mision-content p {
+      margin-bottom: 20px;
+    }
+    
+    .mision-content ul {
+      text-align: left;
+      margin: 20px 0;
+      padding-left: 20px;
+    }
+    
+    .mision-content li {
+      margin-bottom: 10px;
+      position: relative;
+      padding-left: 15px;
+    }
+    
+    .mision-content li::before {
+      content: "•";
+      color: var(--primary-color);
+      font-weight: bold;
+      position: absolute;
+      left: -10px;
+      top: 0;
+    }
+    
+    .return-button {
+      display: inline-flex;
+      align-items: center;
+      background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+      color: var(--white-color);
+      padding: 12px 25px;
+      border-radius: var(--border-radius-lg);
+      text-decoration: none;
+      font-weight: 500;
+      transition: var(--transition);
+      box-shadow: var(--shadow-sm);
+    }
+    
+    .return-button i {
+      margin-right: 8px;
+      transition: transform 0.3s ease;
+    }
+    
+    .return-button:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+    
+    .return-button:hover i {
+      transform: translateX(-4px);
+    }
+    
+    @media (max-width: 768px) {
+      .page-banner h1 {
+        font-size: 2.2rem;
+      }
+      
+      .mision-container {
+        padding: 30px 20px;
+        margin-top: -30px;
+      }
+      
+      .mision-icon {
+        width: 70px;
+        height: 70px;
+        font-size: 2rem;
+        margin-top: -65px;
+      }
+      
+      .mision-content {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Banner principal -->
+  <div class="page-banner">
+    <h1>Nuestra Misión</h1>
+    <div class="header-decoration">
+      <div class="decoration-line"></div>
+      <div class="decoration-circle"></div>
+      <div class="decoration-line"></div>
+    </div>
+  </div>
+
+  <!-- Contenido principal -->
+  <div class="mision-container">
+    <div class="mision-icon">
+      <i class="fas fa-bullseye"></i>
+    </div>
+    
+    <div class="mision-content">
+      <p>
+        En la <strong>I.E. Antonia Moreno de Cáceres Nº 5090</strong>, nuestra misión es formar ciudadanos 
+        responsables, íntegros y comprometidos con la sociedad, fomentando la creatividad, 
+        la innovación y los valores humanos en cada estudiante.
+      </p>
+      
+      <p>
+        Nos dedicamos a proporcionar una educación integral de calidad que desarrolle todas las 
+        dimensiones de la persona: intelectual, social, física, emocional y ética.
+      </p>
+      
+      <p>Nuestros compromisos fundamentales son:</p>
+      <ul>
+        <li>Brindar una enseñanza de excelencia académica, adaptada a los retos del siglo XXI.</li>
+        <li>Fomentar el pensamiento crítico y la capacidad de solucionar problemas.</li>
+        <li>Cultivar los valores de respeto, honestidad, responsabilidad y solidaridad.</li>
+        <li>Promover la inclusión y el respeto a la diversidad en todas sus formas.</li>
+        <li>Preparar a nuestros estudiantes para ser agentes de cambio positivo en su comunidad.</li>
+      </ul>
+    </div>
+    
+    <div style="text-align: center;">
+      <a href="index.html#nosotros" class="return-button">
+        <i class="fas fa-arrow-left"></i> Volver a Nosotros
+      </a>
+    </div>
+  </div>
+</body>
+</html>

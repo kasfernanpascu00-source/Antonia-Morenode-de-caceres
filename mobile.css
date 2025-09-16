@@ -1,0 +1,85 @@
+/* Estilos generales para mejorar la experiencia en dispositivos móviles */
+
+/* Asegurar que todos los elementos se ajustan correctamente */
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Mejorar la visualización de imágenes en dispositivos móviles */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Mejorar el scrolling en iOS */
+html {
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Ajustar el padding en dispositivos táctiles */
+button, input[type="button"], input[type="submit"], .btn {
+  padding: 12px 20px;
+  min-height: 44px; /* Altura mínima recomendada para elementos táctiles */
+}
+
+/* Ajustar el tamaño de fuente base para mejor legibilidad en móviles */
+@media (max-width: 768px) {
+  html {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  html {
+    font-size: 14px;
+  }
+  
+  /* Mejorar el espaciado para contenido en pantallas pequeñas */
+  p {
+    margin-bottom: 1.2em;
+  }
+  
+  h2 {
+    margin-bottom: 0.8em;
+  }
+  
+  /* Ajustar tamaño de iconos para mejor visibilidad */
+  i.fas, i.fab {
+    font-size: 120%;
+  }
+  
+  /* Mejorar contraste y legibilidad de textos */
+  .hero-text, .section-text {
+    text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+  }
+}
+
+/* Ajustes específicos para dispositivos muy pequeños */
+@media (max-width: 360px) {
+  header .logo h1 {
+    font-size: 0.7rem;
+    max-width: 130px;
+  }
+  
+  header .logo img {
+    height: 30px;
+  }
+  
+  .btn, button {
+    padding: 10px 16px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Ajustes para pantallas de alta densidad (Retina) */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .glass-effect {
+    backdrop-filter: blur(10px);
+  }
+  
+  .btn, .card {
+    box-shadow: 0 1px 3px rgba(0,0,0,0.15);
+  }
+}
